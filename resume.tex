@@ -1,0 +1,166 @@
+\documentclass[11pt,a4paper,sans]{moderncv}
+
+% moderncv themes
+\moderncvstyle{classic}
+\moderncvcolor{blue}
+
+% character encoding
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+
+% adjust the page margins
+\usepackage[scale=0.75]{geometry}
+
+% personal data
+\name{Felix}{McCuaig}
+\title{Software Engineer}
+\address{+61 401 549 654}{felixmccuaig@gmail.com}
+\social[linkedin]{felixmccuaig}
+\social[github]{felixmccuaig}
+\homepage{https://felixmccuaig.com}
+
+\begin{document}
+
+\makecvtitle
+
+\section{Education}
+
+\cventry{2021--2024}{B.Sc Mathematics + Computer Science}{University of Melbourne}{}{}{
+\begin{itemize}
+\item Maths + Computer Science at UniMelb
+\item Subjects include: Vector Calculus, Real Analysis, Machine Learning, Database Systems, Computer Systems, Algorithms and Data Structures, Software Design
+\end{itemize}}
+
+\cventry{2015--2020}{VCE Qualification}{Camberwell Grammar School}{}{}{
+\begin{itemize}
+\item Subjects: English, Maths (Methods and Specialist), Chemistry, Latin
+\item UMEP Melbourne Uni first year mathematics extension, Linear Algebra and Calculus 2
+\item Cisco CCNA 1 Networking
+\end{itemize}}
+
+\section{Work Experience}
+
+\cventry{Date--Present}{Software Engineer}{Lyrebird Health}{}{Full Time}{
+\begin{itemize}
+\item [Add your responsibilities and achievements here]
+\item [Include technologies, tools, and impact]
+\item [Highlight key projects and contributions]
+\end{itemize}}
+
+\cventry{Jul 2024--Jan 2025}{Software/Data Engineer}{Kolatr (kolatr.com)}{}{Full Time}{
+\begin{itemize}
+\item Software Engineer with focus on data processing and analytics
+\item Built data pipelines using DBT for processing large amounts of retailer data
+\item Used ClickHouse for analytical data processing and data warehousing (OLAP)
+\item Designed and implemented algorithms for efficient inventory allocation and management
+\item Implemented supervised and unsupervised machine learning techniques
+\item Conducted exploratory data analysis using SQL, Pandas, and Scikit-learn
+\end{itemize}}
+
+\cventry{Sep 2022--Jul 2024}{Software Engineer}{Energetiq (energetiq.com.au)}{}{Part Time}{
+\begin{itemize}
+\item Built energy reconciliation software for Australian energy retailers
+\item Contributed to both frontend and backend in agile team environment
+\item Frontend: React with Redux, Jest unit testing, Cypress integration testing
+\item Backend: Java Spring Boot services, Hibernate, Elasticsearch, Mockito, TestContainers
+\item Databases: Oracle, PostgreSQL, Redis key-value store
+\item Implemented read replica autoscaling using CDK, CloudFormation, and AWS RDS
+\item AWS infrastructure: Lambda, S3, SQS, RDS, Secret Store, Parameter Store, ECS, EC2
+\item DevOps: AWS CodePipelines, Octopus Deploy, Ansible, CloudFormation/CDK (Python)
+\item Observability: OpenTelemetry, Honeycomb, SonarQube, SonarCloud
+\item Developed distributed systems and AWS Lambda functions
+\end{itemize}}
+
+\cventry{Aug 2021--Sep 2022}{Tech Lead}{EVUp (evup.com.au)}{}{Full Time}{
+\begin{itemize}
+\item Responsible for design and implementation of EV Charging management software
+\item Turned user stories into software implementations and designed client solutions
+\item Built OCPP network for smart electric vehicle chargers
+\item Implemented OCPI API for third-party product integration
+\item Created and deployed GraphQL server with CI/CD pipeline using Cloud Build
+\item Deployed services with Cloud Run, implemented Redux in React application
+\item Created end-to-end prepayments and postpayments system for EV charging
+\item API integrations with Xero, Trello, Square, and Stripe
+\item Created React Native mobile application
+\item Set up monorepo and project code sharing
+\item Led project growth from ~10k to ~40k lines of code
+\end{itemize}}
+
+\cventry{May 2018--Jun 2018}{Intern}{Energetiq (energetiq.com.au)}{}{High School Work Experience}{
+\begin{itemize}
+\item Gained exposure to professional software development environment
+\item Built software development skills and contributed to frontend team
+\end{itemize}}
+
+\section{Passion Projects / Open Source}
+
+\cventry{2022}{Personal Developer Site}{felixmccuaig.com}{}{}{
+\begin{itemize}
+\item Created personal developer site using React
+\item Repository: \url{https://github.com/felixmccuaig/felix-blog}
+\end{itemize}}
+
+\cventry{2019}{Flutter Autocomplete TextField}{}{}{Open Source Package}{
+\begin{itemize}
+\item Created Flutter UI component for autocomplete text field
+\item Published on pub.dev, used worldwide in Flutter projects
+\item Repository: \url{https://github.com/felixmccuaig/flutter-autocomplete-textfield}
+\end{itemize}}
+
+\cventry{2019}{ESP8266 Firmware Rewrite}{}{}{Hardware Project}{
+\begin{itemize}
+\item Reprogrammed wireless IoT device to route traffic into Ethernet gateway
+\item Included circuit design and hardware augmentation
+\item Repository: \url{https://github.com/felixmccuaig/esp-link}
+\end{itemize}}
+
+\cventry{2018}{ShareShop App}{}{}{Mobile Application}{
+\begin{itemize}
+\item Collaborative shopping list app using Firebase and Google Cloud
+\item Machine learning and OCR for recipe recommendations
+\item Frontend written in Flutter
+\item Repository: \url{https://github.com/felixmccuaig/flutter-autocomplete-textfield}
+\end{itemize}}
+
+\cventry{2018}{AppleIntelIWM}{}{}{OS X Kernel Driver}{
+\begin{itemize}
+\item Network driver for Intel IWM card on macOS
+\item Studied OS X and iOS kernel programming and Linux device drivers
+\item Repository: \url{https://github.com/felixmccuaig/appleinteliwm}
+\end{itemize}}
+
+\section{Side Projects}
+
+\cventry{Present}{Greyhounds Trading System}{}{}{Statistical ML Model}{
+\begin{itemize}
+\item Statistical ML model to price greyhounds using fundamental modeling
+\item XGBoost for +EV betting opportunities
+\end{itemize}}
+
+\cventry{Present}{HFT System}{}{}{High Frequency Trading}{
+\begin{itemize}
+\item HFT for alternative markets in Rust using Avellaneda-Stoikov model
+\end{itemize}}
+
+\section{Skills}
+
+\subsection{Programming Languages}
+\cvitem{Languages}{\texttt{TypeScript, Python, Java, Rust}}
+\cvitem{Paradigms}{\texttt{OOP, Functional Programming, Service Based Architecture, Monorepo}}
+
+\subsection{Technologies \& Frameworks}
+\cvitem{Frontend}{\texttt{React, Next.js, Redux, CSS, Tailwind, GraphQL (Apollo Client)}}
+\cvitem{Backend}{\texttt{Node.js, Express, GraphQL (Apollo), Docker, WebSocket}}
+\cvitem{Databases}{\texttt{MongoDB, Firestore, MySQL, PlanetScale, Oracle, PostgreSQL}}
+\cvitem{Data Science}{\texttt{Keras, Scikit-learn, Pandas, XGBoost}}
+
+\subsection{Cloud \& DevOps}
+\cvitem{AWS}{\texttt{Lambda, S3, SQS, RDS, ECS, EC2, CloudFormation, CDK}}
+\cvitem{Tools}{\texttt{Docker, Ansible, AWS CodePipeline, Octopus Deploy}}
+\cvitem{Observability}{\texttt{OpenTelemetry, Honeycomb, SonarQube, SonarCloud}}
+
+\section{Interests}
+\cvitem{Professional}{\texttt{Design and operation of commercial software at scale}}
+\cvitem{Technical}{\texttt{Complex software architecture, Data Science, ML, Distributed Systems}}
+
+\end{document}
